@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NASA APOD Viewer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>NASA Astronomy Picture of the Day</h1>
+        <div class="controls">
+            <input type="date" id="date-input">
+            <button id="fetch-btn">Fetch Image</button>
+            <button id="random-btn">Random Image</button>
+        </div>
+        <div id="apod-container">
+            <h2 id="apod-title"></h2>
+            <img id="apod-img" src="" alt="APOD Image">
+            <p id="apod-desc"></p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
